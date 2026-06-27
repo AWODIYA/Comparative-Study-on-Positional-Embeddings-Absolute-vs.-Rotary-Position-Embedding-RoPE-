@@ -1,4 +1,4 @@
-# A Comparative Study on Positional Embeddings: Absolute vs. Rotary Position Embedding (RoPE)
+# A Comparative Study on Positional Embeddings: Absolute vs. Rotary Position Embedding (RoPE).
 
 A comprehensive experimental blueprint and comparative analysis of positional encoding methods in transformer architectures, evaluating absolute positional baselines against Rotary Position Embedding (RoPE).
 
